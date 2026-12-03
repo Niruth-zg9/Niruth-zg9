@@ -136,7 +136,6 @@ Hello! I am **Vongan Niruth**, a dedicated Computer Science & Information Techno
 
 <div align="center">
   <!-- GitHub Stats & Most Used Languages -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vongan-niruth-cam&show_icons=true&theme=tokyonight&hide_border=true" alt="Vongan Niruth's GitHub Stats" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niruth-zg9&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </div>
 
